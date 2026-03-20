@@ -1,0 +1,17 @@
+{
+  "name": "hr-onboarding",
+  "version": "1.0.0",
+  "description": "Employee onboarding orchestration system — 8 hours of admin per hire reduced to 20 minutes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.19.2",
+    "node-sqlite3-wasm": "^0.8.55",
+    "resend": "^3.2.0",
+    "uuid": "^9.0.1"
+  }
+}

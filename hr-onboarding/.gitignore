@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Database files (contain PII — do not commit)
+*.db
+*.db-shm
+*.db-wal
+*.db.lock
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

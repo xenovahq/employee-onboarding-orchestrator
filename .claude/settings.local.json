@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(node -e \"require\\(''./database''\\); require\\(''./email''\\); console.log\\(''modules OK''\\)\")",
+      "Bash(npm rebuild:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(curl -s -X POST http://localhost:3003/hr/submit -d \"name=Jane+Doe&email=jane@example.com&role=Senior+Designer&department=Product&start_date=2026-04-01&manager_name=Alex+Johnson&manager_email=alex@company.com\" -w \"\\\\nHTTP %{http_code}\" -L)",
+      "Bash(curl -v -X POST http://localhost:3003/hr/submit -d \"name=Jane+Doe&email=jane@example.com&role=Designer&department=Product&start_date=2026-04-01&manager_name=Alex&manager_email=alex@co.com\")",
+      "Bash(curl -v http://localhost:3003/hr/submit)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}
